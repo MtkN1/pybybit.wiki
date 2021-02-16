@@ -13,6 +13,8 @@ Pybyitには以下の機能があります。
 
 ## Get Started
 
+以下はプライベートAPIを呼び出す最も簡単な例です。
+
 ```python
 import pybybit
 client = pybybit.API(key='YOUR_API_KEY', secret='YOUR_API_SECRET')
@@ -20,3 +22,7 @@ client = pybybit.API(key='YOUR_API_KEY', secret='YOUR_API_SECRET')
 r = client.rest.inverse.private_order_list(symbol='BTCUSD')
 print(r.json())
 ```
+
+## Quickstart
+
+基本的な使い方は、[Quickstart](https://github.com/MtkN1/pybybit/wiki/Quickstart) Wikiページへ
