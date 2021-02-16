@@ -20,5 +20,3 @@ client = pybybit.API(key='YOUR_API_KEY', secret='YOUR_API_SECRET')
 r = client.rest.inverse.private_order_list(symbol='BTCUSD')
 print(r.json())
 ```
-
-### 
