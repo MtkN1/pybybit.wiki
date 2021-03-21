@@ -116,9 +116,7 @@ WebSocket APIの受信データはREST APIとは違い、差分データを含�
 
 ```python
 store = pybybit.DataStore()
-client.rest.add_callback(store.onresponse)
 client.ws.add_callback(store.onmessage)
-client.rest.initialize_request_inverse(symbol='BTCUSD')
 client.ws.run_forever_inverse(topics=['orderBookL2_25.BTCUSD'])
 while len(store.orderbook) == 0:
     store.wait()
