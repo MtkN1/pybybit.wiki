@@ -45,7 +45,7 @@ response = client.rest.futures.private_position_list(symbol='BTCUSDM21')
 print(response.json())
 ```
 
-インバース無期限のAPIは`client.rest.inverse`、リニア無期限のAPIは`client.rest.linear`、インバース先物のAPIは`client.rest.futures`というように分かれています。
+インバース無期限のAPIは`client.rest.inverse`、リニア無期限のAPIは`client.rest.linear`、インバース先物のAPIは`client.rest.futures`、からメソッドを呼び出します。
 
 その他の注文送信のAPIなど、全てのAPIのメソッド名は、[Endpoints](https://github.com/MtkN1/pybybit/wiki/Endpoints) のWikiページをご覧ください。
 
@@ -58,14 +58,14 @@ print(response.json())
 
 レスポンスは[requests](https://requests-docs-ja.readthedocs.io/en/latest/)モジュールのResponseクラスをインターフェースとして使用しています。
 
-APIの結果を辞書形式で受け取る為には、`responce.json()`で取得できるだけ把握できていれば大丈夫です。
+APIの結果を辞書形式で受け取る為には、`responce.json()`で取得できることだけ把握できていればPyBybitを利用できます。
 
 ```python
 data = response.json()
 print(data['result'])
 ```
 
-詳細が知りたい場合はrequestsの[リファレンス](https://requests.readthedocs.io/en/latest/api/#requests.Response) をご覧ください。
+インタフェースの詳細が知りたい場合はrequestsの[リファレンス](https://requests.readthedocs.io/en/latest/api/#requests.Response) をご覧ください。
 
 ## WebSocket APIの呼び出し
 
@@ -108,7 +108,7 @@ input()
 
 WebSocket APIの受信データはREST APIとは違い、差分データを含んでいます。差分データがあると整合性の取れたデータを保管するには多くの実装を必要とします。
 
-そこでPyBybitにはそれらを実装した、自動でデータを処理するデータストアクラスを用意しました。
+そこでPyBybitにはそれらを実装し、自動でデータを処理するデータストアクラスの機能があります。
 
 ## データストアクラスの使い方
 
