@@ -1,6 +1,6 @@
 # DataStore Class
 
-**[WIP]** データストアは暫定的な実装を含んでいる為、今後仕様変更を行う可能性があります
+**[WIP]** データストアは暫定的な実装を含んでいる為、今後も仕様変更を行う可能性があります
 
 ## データストアについて
 
@@ -35,13 +35,13 @@ client.ws.run_forever_inverse(topics=[
 ])
 ```
 
-※初期化リクエストは、BybitのWebSocketでは注文・ポジション・残高の初期情報がない為REST APIで代用する為に行います。
+※初期化リクエストは、BybitのWebSocketでは注文・ポジション・残高の初期情報がない為REST APIで代用する為に行います。リニアの場合は`initialize_request_linear`、インバース先物の場合は`initialize_request_futures`。
 
 ## データモデル
 
 データストアクラスには以下データモデルがあります。
 
-| 名称 | トピック名 | メンバ名 | 専用メソッド |
+| 名称 | WSトピック名 | メンバ名 | 専用メソッド |
 | --- | --- | --- | --- |
 | 板情報 | `orderBookL2_25`<br>`orderBook_200` | `store.orderbook` | `getbest`<br>`getsorted` |
 | トレード | `trade` | `store.trade` |  |
@@ -57,7 +57,7 @@ client.ws.run_forever_inverse(topics=[
 
 各データモデルでは`get`、`getlist`メソッドでデータを検索・取得できます。一先ず引数なしで`getlist()`を表示してみると、全件データがみれて把握し易いでしょう。
 
-格納されているデータ形式については、[Bybit API Docs - WebSocket Data](https://bybit-exchange.github.io/docs/inverse/#t-websocket) を参照してください。
+格納されているデータ形式については、WSトピック名を元に [Bybit API Docs - WebSocket Data](https://bybit-exchange.github.io/docs/inverse/#t-websocket) を参照してください。
 
 またいくつかのデータモデルでは専用メソッドがあり、扱いやすい形式のデータを取得できます。
 
