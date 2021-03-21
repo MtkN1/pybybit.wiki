@@ -1,6 +1,6 @@
-# メソッド名⇔エンドポイント名 対応表
-## Inverse
-| Function Name | Http Method | Endpoint URL | Description |
+## メソッド名⇔エンドポイント名 対応表
+### Inverse
+| Method Name | Http Method | Endpoint URL | Description |
 | --- | --- | --- | --- |
 | public_orderbook_l2 | GET | /v2/public/orderBook/L2 | Orderbook |
 | public_kline_list | GET | /v2/public/kline/list | Query Kline |
@@ -45,8 +45,8 @@
 | private_exchangeorder_list | GET | /v2/private/exchange-order/list | Asset Exchange Records |
 | public_time | GET | /v2/public/time | Server Time |
 | public_announcement | GET | /v2/public/announcement | Announcement |
-## Linear
-| Function Name | Http Method | Endpoint URL | Description |
+### Linear
+| Method Name | Http Method | Endpoint URL | Description |
 | --- | --- | --- | --- |
 | public_kline | GET | /public/linear/kline | Query Kline |
 | public_recenttradingrecords | GET | /public/linear/recent-trading-records | Public Trading Records |
@@ -79,5 +79,30 @@
 | private_position_setrisk | POST | /private/linear/position/set-risk | Set Risk Limit |
 | private_funding_predictedfunding | GET | /private/linear/funding/predicted-funding | Predicted Funding Rate and My Funding Fee |
 | private_funding_prevfunding | GET | /private/linear/funding/prev-funding | My Last Funding Fee |
+| public_time | GET | /v2/public/time | Server Time |
+| public_announcement | GET | /v2/public/announcement | Announcement |
+### Futures
+| Method Name | Http Method | Endpoint URL | Description |
+| --- | --- | --- | --- |
+| private_order_create | POST | /futures/private/order/create | Place Active Order |
+| private_order_list | GET | /futures/private/order/list | Get Active Order |
+| private_order_cancel | POST | /futures/private/order/cancel | Cancel Active Order |
+| private_order_cancelall | POST | /futures/private/order/cancelAll | Cancel All Active Orders |
+| private_order_replace | POST | /futures/private/order/replace | Replace Active Order |
+| private_order | GET | /futures/private/order | Query Active Order (real-time) |
+| private_stoporder_create | POST | /futures/private/stop-order/create | Place Conditional Order |
+| private_stoporder_list | GET | /futures/private/stop-order/list | Get Conditional Order |
+| private_stoporder_cancel | POST | /futures/private/stop-order/cancel | Cancel Conditional Order |
+| private_stoporder_cancelall | POST | /futures/private/stop-order/cancelAll | Cancel All Conditional Orders |
+| private_stoporder_replace | POST | /futures/private/stop-order/replace | Replace Conditional Order |
+| private_stoporder | GET | /futures/private/stop-order | Query Conditional Order (real-time) |
+| private_position_list | GET | /futures/private/position/list | My Position |
+| private_position_changepositionmargin | POST | /futures/private/position/change-position-margin | Change Margin |
+| private_position_tradingstop | POST | /futures/private/position/trading-stop | Set Trading-Stop |
+| private_position_leverage_save | POST | /futures/private/position/leverage/save | Set Leverage |
+| private_position_switchmode | POST | /futures/private/position/switch-mode | Position Mode Switch |
+| private_position_switchisolated | POST | /futures/private/position/switch-isolated | Cross/Isolated Margin Switch |
+| private_execution_list | GET | /futures/private/execution/list | User Trade Records |
+| private_trade_closedpnl_list | GET | /futures/private/trade/closed-pnl/list | Closed Profit and Loss |
 | public_time | GET | /v2/public/time | Server Time |
 | public_announcement | GET | /v2/public/announcement | Announcement |
