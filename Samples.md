@@ -1,3 +1,3 @@
-# bot samples for PyBybit
+# Samples for PyBybit
 
-PyBybitを使用したbotの作成例を書く予定・・・
+PyBybitを利用したbotの作成例を書く予定・・・
