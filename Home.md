@@ -1,6 +1,6 @@
 # Pybybit Wiki
 
-## Futures
+## Feature
 
 Pybyitは仮想通貨デリバティブ取引所BybitのAPIを簡単に扱うことができる、Pythonライブラリです。
 
@@ -13,13 +13,12 @@ Pybyitには以下の機能があります。
 
 ## Get Started
 
-以下はプライベートAPIを呼び出す最も簡単な例です。
+以下はプライベートAPI(注文情報)を取得して表示する最も簡単な例です。
 
 ```python
 import pybybit
 client = pybybit.API(key='YOUR_API_KEY', secret='YOUR_API_SECRET')
-# オーダー情報取得
-r = client.rest.inverse.private_order_list(symbol='BTCUSD')
+r = client.rest.inverse.private_order(symbol='BTCUSD')
 print(r.json())
 ```
 
