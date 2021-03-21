@@ -38,4 +38,8 @@ print(r.json())
 
 ## Quickstart
 
-基本的な使い方は、[Quickstart](https://github.com/MtkN1/pybybit/wiki/Quickstart) のWikiページへ
+基本的な使い方は、[Quickstart](https://github.com/MtkN1/pybybit/wiki/Quickstart) Wikiページへ
+
+## Samples
+
+PyBybitを利用したbotのサンプルコードは [Samples](https://github.com/MtkN1/pybybit/wiki/Samples) Wikiページへ
