@@ -71,7 +71,7 @@ print(data['result'])
 
 WebSocket APIを呼び出すことで、各種情報をリアルタイムに受信することができます。
 
-以下のようにしてWebSocket APIを呼び出すことが出来ます。
+以下のようにしてWebSocket APIを呼び出すことが出来ます。WebSocketは新しいスレッドを作成して常駐します。
 
 引数`topics`には購読するトピックを指定します。
 
