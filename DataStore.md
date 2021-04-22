@@ -87,7 +87,7 @@ client.ws.run_forever_inverse(topics=[
 
 ```python
 # BTCUSD のティッカーを取得
-print(store.instrument.get('BTCUSD'))
+print(store.instrument.get(symbol='BTCUSD'))
 
 # ティッカー(instrument)の内部キーを表示
 print(store.instrument._KEYS)
@@ -106,7 +106,7 @@ print(store.instrument._KEYS)
 
 ```python
 # BTCUSD の全てのアクティブ注文を取得
-print(store.order.getlist('BTCUSD'))
+print(store.order.getlist(symbol='BTCUSD'))
 ```
 
 ### 専用メソッド
