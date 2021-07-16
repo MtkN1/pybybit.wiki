@@ -2,7 +2,7 @@
 ### Inverse
 | Method Name | Http Method | Endpoint URL | Description |
 | --- | --- | --- | --- |
-| public_orderbook_l2 | GET | /v2/public/orderBook/L2 | Orderbook |
+| public_orderbook_l2 | GET | /v2/public/orderBook/L2 | Order book |
 | public_kline_list | GET | /v2/public/kline/list | Query Kline |
 | public_tickers | GET | /v2/public/tickers | Latest Information for Symbol |
 | public_tradingrecords | GET | /v2/public/trading-records | Public Trading Records |
@@ -32,8 +32,10 @@
 | private_position_leverage_save | POST | /v2/private/position/leverage/save | Set Leverage |
 | private_execution_list | GET | /v2/private/execution/list | User Trade Records |
 | private_trade_closedpnl_list | GET | /v2/private/trade/closed-pnl/list | Closed Profit and Loss |
-| private_wallet_risklimit_list | GET | /open-api/wallet/risk-limit/list | Get Risk Limit |
-| private_wallet_risklimit | POST | /open-api/wallet/risk-limit | Set Risk Limit |
+| private_tpsl_switchmode | POST | /v2/private/tpsl/switch-mode | Full/Partial Position SL/TP Switch |
+| private_position_switchisolated | POST | /v2/private/position/switch-isolated | Cross/Isolated Margin Switch |
+| public_risklimit_list | GET | /v2/public/risk-limit/list | Get Risk Limit |
+| private_position_risklimit | POST | /v2/private/position/risk-limit | Set Risk Limit |
 | public_funding_prevfundingrate | GET | /v2/public/funding/prev-funding-rate | Get the Last Funding Rate |
 | private_funding_prevfunding | GET | /v2/private/funding/prev-funding | My Last Funding Fee |
 | private_funding_predictedfunding | GET | /v2/private/funding/predicted-funding | Predicted Funding Rate and My Funding Fee |
@@ -101,8 +103,10 @@
 | private_position_tradingstop | POST | /futures/private/position/trading-stop | Set Trading-Stop |
 | private_position_leverage_save | POST | /futures/private/position/leverage/save | Set Leverage |
 | private_position_switchmode | POST | /futures/private/position/switch-mode | Position Mode Switch |
+| private_tpsl_switchmode | POST | /futures/private/tpsl/switch-mode | Full/Partial Position SL/TP Switch |
 | private_position_switchisolated | POST | /futures/private/position/switch-isolated | Cross/Isolated Margin Switch |
 | private_execution_list | GET | /futures/private/execution/list | User Trade Records |
 | private_trade_closedpnl_list | GET | /futures/private/trade/closed-pnl/list | Closed Profit and Loss |
+| private_position_risklimit | POST | /futures/private/position/risk-limit | Set Risk Limit |
 | public_time | GET | /v2/public/time | Server Time |
 | public_announcement | GET | /v2/public/announcement | Announcement |
